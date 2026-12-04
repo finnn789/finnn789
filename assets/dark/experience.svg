@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1000 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience — PT Andalas Petroleum Service, Cashier SaaS, and Self-Taught Fullstack Journey">
+  <style>
+    :root { --bone: #EAEAEA; --muted: #8B949E; --dim: #6E7681; --rule: #30363D; --accent: #FFFFFF; --node-bg: #0D1117; --core-bg: #161B22; --ghost: #21262D; --ink: #EAEAEA; --paper: #0D1117; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .rise { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity:0;transform:translateY(8px); } to { opacity:1;transform:translateY(0); } }
+    .a1{animation-delay:.15s} .a2{animation-delay:.35s} .a3{animation-delay:.55s}
+    @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; } }
+  </style>
+
+  <line x1="128" y1="10" x2="128" y2="270" stroke="var(--rule)" stroke-width="1" opacity=".6"/>
+
+  <g class="rise a1">
+    <text class="mono" x="48" y="40"  font-size="12" fill="var(--accent)" font-weight="700" letter-spacing="1.8">6 MOS</text>
+    <text class="mono" x="144" y="40" font-size="15" fill="var(--bone)" font-weight="700">PT Andalas Petroleum Service &#183; Frontend Engineer</text>
+    <text class="mono" x="144" y="66" font-size="13.5" fill="var(--muted)">engineered production frontend interfaces with clean component architecture</text>
+    <text class="mono" x="144" y="88" font-size="13.5" fill="var(--muted)">delivered responsive user workflows, API integrations &amp; UI maintainability</text>
+  </g>
+
+  <g class="rise a2">
+    <text class="mono" x="48" y="136" font-size="12" fill="var(--accent)" font-weight="700" letter-spacing="1.8">ACTIVE</text>
+    <text class="mono" x="144" y="136" font-size="15" fill="var(--bone)" font-weight="700">Cashier SaaS &#183; Fullstack Architect (Multi-Tenant POS)</text>
+    <text class="mono" x="144" y="162" font-size="13.5" fill="var(--muted)">Java / Spring backend &amp; React / Next.js frontend with N-Tier &amp; RBAC isolation</text>
+    <text class="mono" x="144" y="184" font-size="13.5" fill="var(--muted)">currently building AI Assistance Analysis for multi-tenant store analytics</text>
+  </g>
+
+  <g class="rise a3">
+    <text class="mono" x="48" y="232" font-size="12" fill="var(--accent)" font-weight="700" letter-spacing="1.8">2022 –</text>
+    <text class="mono" x="144" y="232" font-size="15" fill="var(--bone)" font-weight="700">Self-Taught Developer &#183; 4+ Years of Coding Experience</text>
+    <text class="mono" x="144" y="258" font-size="13.5" fill="var(--muted)">started with JavaScript (Laporan Kita) &#8594; full-stack engineering &amp; RAG/MCP systems</text>
+  </g>
+</svg>

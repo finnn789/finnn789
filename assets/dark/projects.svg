@@ -1,0 +1,44 @@
+<svg viewBox="0 0 1000 370" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured projects by Muhammad Arifin">
+  <style>
+    :root { --bone: #EAEAEA; --muted: #8B949E; --dim: #6E7681; --rule: #30363D; --accent: #FFFFFF; --node-bg: #0D1117; --core-bg: #161B22; --ghost: #21262D; --ink: #EAEAEA; --paper: #0D1117; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .row { opacity:0; animation:reveal .55s cubic-bezier(.2,.7,.2,1) forwards; }
+    .rule { stroke:var(--rule); stroke-width:1; }
+    .title { fill:var(--accent); font-size:17px; font-weight:700; letter-spacing:.8px; }
+    .badge { fill:var(--muted); font-size:11px; letter-spacing:1.5px; }
+    .copy { fill:var(--bone); font-size:12.5px; }
+    .meta { fill:var(--muted); font-size:11px; letter-spacing:.5px; }
+    @keyframes reveal { from { opacity:0; } to { opacity:1; } }
+    .r1{animation-delay:.08s}.r2{animation-delay:.20s}.r3{animation-delay:.32s}
+    @media (prefers-reduced-motion:reduce) { .row { animation:none; opacity:1; } }
+  </style>
+
+  <g class="mono">
+    <g class="row r1" transform="translate(0 18)">
+      <text class="title" x="48" y="24">01 / CASHIER SAAS (BACKEND + FRONTEND)</text>
+      <text class="badge" x="952" y="24" text-anchor="end">ONGOING · AI POS ANALYSIS</text>
+      <text class="copy" x="48" y="50">Full-stack Multi-Tenant POS platform (cashier-saas &amp; cashier-saas-ui) built with N-Tier Architecture and RBAC.</text>
+      <text class="copy" x="48" y="70">Enforces strict tenant &amp; outlet-level data isolation, actively expanding with AI Assistance Analysis for store insights.</text>
+      <text class="meta" x="48" y="91">JAVA &#183; SPRING &#183; REACT &#183; NEXT.JS &#183; TYPESCRIPT &#183; POSTGRESQL &#183; DOCKER &#183; MULTI-TENANT</text>
+      <line class="rule" x1="48" y1="108" x2="952" y2="108"/>
+    </g>
+
+    <g class="row r2" transform="translate(0 134)">
+      <text class="title" x="48" y="24">02 / MCP RAG PDF READER</text>
+      <text class="badge" x="952" y="24" text-anchor="end">FEATURED · AI PIPELINE</text>
+      <text class="copy" x="48" y="50">MCP Server and RAG pipeline designed to read, index, and reason over long scientific and technical documents.</text>
+      <text class="copy" x="48" y="70">Processes academic papers, journals, theses, and technical books with minimal token usage and high retrieval accuracy.</text>
+      <text class="meta" x="48" y="91">PYTHON &#183; FASTAPI &#183; MCP SERVER &#183; RAG PIPELINE &#183; SEMANTIC RETRIEVAL</text>
+      <line class="rule" x1="48" y1="108" x2="952" y2="108"/>
+    </g>
+
+    <g class="row r3" transform="translate(0 250)">
+      <text class="title" x="48" y="24">03 / LAPORAN KITA</text>
+      <text class="badge" x="952" y="24" text-anchor="end">ORIGIN · FIRST PROJECT</text>
+      <text class="copy" x="48" y="50">My first web application project built during my self-taught coding journey starting in 2022 with JavaScript.</text>
+      <text class="copy" x="48" y="70">Established foundational experience in full-stack CRUD workflows, reporting interfaces, and collaborative Git workflows.</text>
+      <text class="meta" x="48" y="91">JAVASCRIPT &#183; WEB APPLICATION &#183; MAMOYKUN/LAPORAN_KITA</text>
+      <line class="rule" x1="48" y1="108" x2="952" y2="108"/>
+    </g>
+  </g>
+</svg>

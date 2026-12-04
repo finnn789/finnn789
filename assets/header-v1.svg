@@ -1,0 +1,49 @@
+<svg viewBox="0 0 1000 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammad Arifin — Fullstack Developer">
+  <style>
+    :root { --bone: #111111; --muted: #555555; --dim: #777777; --rule: #D0D0D0; --accent: #000000; --node-bg: #FFFFFF; --core-bg: #F6F8FA; --ghost: #E6E6E6; --ink: #111111; --paper: #FFFFFF; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.4s cubic-bezier(.6,0,.2,1) forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity:0;transform:translateY(12px); } to { opacity:1;transform:translateY(0); } }
+    .fade { opacity: 0; animation: fade .7s ease forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    .a1{animation-delay:.15s} .a2{animation-delay:.4s} .a3{animation-delay:.7s} .a4{animation-delay:1.0s} .a5{animation-delay:1.25s} .a6{animation-delay:1.5s}
+    @media (prefers-reduced-motion: reduce) {
+      .draw,.rise,.fade { animation: none; }
+      .draw{stroke-dashoffset:0} .rise,.fade{opacity:1}
+    }
+  </style>
+
+  <line class="draw a1" x1="48" y1="58" x2="952" y2="58" stroke="var(--rule)" stroke-width="1"/>
+  <g class="fade a1">
+    <text class="mono" fill="var(--muted)" x="48" y="44" font-size="11" letter-spacing="3.5">PORTFOLIO — INDEX N&#186; 001</text>
+    <text class="mono" fill="var(--muted)" x="952" y="44" font-size="11" letter-spacing="3.5" text-anchor="end">GITHUB.COM/FINNN789</text>
+  </g>
+
+  <g class="rise a2">
+    <text fill="var(--accent)" class="mono" x="46" y="168" font-size="66" font-weight="700" letter-spacing="-2">Muhammad Arifin</text>
+  </g>
+  <g class="fade a3">
+    <text fill="var(--muted)" class="mono" x="48" y="208" font-size="18">Fullstack Developer — Multi-Tenant SaaS &amp; AI Systems.</text>
+  </g>
+
+  <g class="fade a4">
+    <text fill="var(--dim)" class="mono" x="48" y="264" font-size="12.5" letter-spacing="1">focus  &#9656;</text>
+    <text fill="var(--bone)" class="mono" x="128" y="264" font-size="12.5" letter-spacing="0.8">Java · Spring · React · Next.js · Python · FastAPI · PostgreSQL · MCP / RAG</text>
+  </g>
+  <g class="fade a5">
+    <text fill="var(--dim)" class="mono" x="48" y="290" font-size="12.5" letter-spacing="1">status &#9656;</text>
+    <text fill="var(--muted)" class="mono" x="128" y="290" font-size="12.5" letter-spacing="0.8">building AI Assistance Analysis for Multi-Tenant POS · open to collaboration</text>
+  </g>
+
+  <line class="draw a5" x1="48" y1="330" x2="952" y2="330" stroke="var(--rule)" stroke-width="1"/>
+  <g class="fade a6">
+    <text fill="var(--muted)" class="mono" x="48" y="362" font-size="11.5" letter-spacing="2.8">FULLSTACK SYSTEMS</text>
+    <text fill="var(--dim)" class="mono" x="255" y="362" font-size="11.5">&#183;</text>
+    <text fill="var(--muted)" class="mono" x="280" y="362" font-size="11.5" letter-spacing="2.8">MULTI-TENANT SAAS</text>
+    <text fill="var(--dim)" class="mono" x="492" y="362" font-size="11.5">&#183;</text>
+    <text fill="var(--muted)" class="mono" x="518" y="362" font-size="11.5" letter-spacing="2.8">MCP &amp; RAG PIPELINES</text>
+    <text fill="var(--muted)" class="mono" x="952" y="362" font-size="11.5" letter-spacing="2.8" text-anchor="end">4+ YRS · SINCE 2022</text>
+  </g>
+</svg>
